@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Klivio | Accueil</title>
+    <meta name="description" content="Klivio : formations en ligne en développement personnel. Prise de parole, gestion du stress, communication, leadership. Progressez à votre rythme.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="output.css">
+</head>
+<body class="text-navy">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[200] focus:py-3 focus:px-5 focus:rounded focus:bg-white focus:text-navy">Aller au contenu principal</a>
+ 
+<header class="flex items-center py-5 px-[6%] bg-navy text-white zone-sombre tablet:justify-between tablet:py-4 tablet:px-6">
+
+        <a href="index.html" class="mr-[168px] desktop:mr-[100px] laptop:mr-[60px] small:mr-[30px] tablet:mr-0">
+            <img src="./images/logo.png" alt="Klivio, retour à l'accueil" class="w-[85px]">
+        </a>
+ 
+        <nav aria-label="Navigation principale" class="shrink-0 mr-[143px] desktop:mr-[90px] laptop:mr-[50px] small:mr-[30px] tablet:hidden">
+            <a href="#formations-populaires" class="text-[15px] font-medium whitespace-nowrap hover:text-green">
+                Les formations</a>
+        </nav>
+ 
+        <search class="block w-1/3 tablet:hidden">
+ 
+            <form action="#" method="get" class="relative flex items-center">
+                <input
+                    type="search"
+                    name="q"
+                    placeholder="Rechercher"
+                    aria-label="Rechercher une formation"
+                    required
+                    class="w-full py-2.5 pr-11 pl-[19px] border border-white rounded bg-navy text-[15px] leading-[18px] placeholder:text-white">
+ 
+                <button type="submit" aria-label="Rechercher" class="absolute right-3 flex">
+                    <i class="fa-solid fa-magnifying-glass text-[19px]" aria-hidden="true"></i>
+                </button>
+ 
+            </form>
+ 
+        </search>
+ 
+        <div class="flex justify-end gap-[19px] w-1/3 tablet:hidden">
+ 
+            <a href="#" class="laptop:w-[110px] bg-white text-navy btn">
+                Connexion</a>
+            <a href="#" class="laptop:w-[110px] bg-gradient-to-r from-green to-[#17B8DF] text-navy btn">
+                Inscription</a>
+ 
+        </div>
+        <input type="checkbox" id="menu-toggle" class="peer hidden tablet:block absolute w-px h-px opacity-0">
+        <label for="menu-toggle" class="hidden tablet:flex flex-col justify-center gap-[5px] w-10 h-10 cursor-pointer peer-focus-visible:outline peer-focus-visible:outline-[3px] peer-focus-visible:outline-offset-[3px] peer-focus-visible:outline-neutral">
+            <span aria-hidden="true" class="block w-6 h-0.5 mx-auto bg-white"></span>
+            <span aria-hidden="true" class="block w-6 h-0.5 mx-auto bg-white"></span>
+            <span aria-hidden="true" class="block w-6 h-0.5 mx-auto bg-white"></span>
+            <span class="sr-only">Ouvrir ou fermer le menu</span>
+        </label>
+ 
+        <label for="menu-toggle" class="fixed inset-0 z-[90] bg-black/50 opacity-0 invisible transition-[opacity,visibility] duration-[250ms] peer-checked:opacity-100 peer-checked:visible"><span class="sr-only">Fermer le menu</span></label>
+        <aside aria-label="Menu mobile" class="fixed top-0 right-0 z-[100] flex flex-col gap-6 w-80 max-w-[85%] h-full py-6 px-5 bg-navy translate-x-full invisible transition-[transform,visibility] duration-[250ms] ease-out peer-checked:translate-x-0 peer-checked:visible">
+            <label for="menu-toggle" class="self-end py-1 px-2.5 text-[28px] leading-none cursor-pointer"><span aria-hidden="true">&times;</span><span class="sr-only">Fermer le menu</span></label>
+            <nav aria-label="Navigation mobile" class="flex flex-col gap-4">
+                <a href="#formations-populaires" class="font-medium hover:text-green">Les formations</a>
+            </nav>
+            <div class="flex flex-col gap-3">
+                <a href="#" class="bg-white text-navy btn">Connexion</a>
+                <a href="#" class="bg-gradient-to-r from-green to-[#17B8DF] text-navy btn">Inscription</a>
+            </div>
+        </aside>
+    </header>
+ 
+    <main id="main">
+        <section class="flex flex-col items-center justify-center min-h-[450px] tablet:min-h-[320px] py-12 px-[6%] tablet:px-6 text-center bg-[linear-gradient(94deg,rgba(68,221,138,0.8)_3%,rgba(21,183,226,0.8)_98%),url('./images/bg-header.png')] bg-center bg-cover bg-no-repeat">
+ 
+            <h1 class="mb-[9px] text-[47px] tablet:text-[30px] font-extrabold leading-[56px] tablet:leading-9 uppercase">Klivio, l'allié de votre progression</h1>
+            <p class="mb-[22px] text-[20px] font-medium leading-6 uppercase">Les meilleures formations sur le développement personnel</p>
+            <a href="#avantages" class="bg-white text-navy btn">En savoir plus</a>
+ 
+        </section>
+ 
+        <section id="formations-populaires" aria-labelledby="formation-populaires" class="pt-11 px-[6%] pb-[51px] tablet:py-10 tablet:px-6">
+            <h2 id="formation-populaires" class="mb-12 tablet:mb-7 text-[35px] font-bold leading-[43px] tablet:text-center">
+                Les formations populaires
+            </h2>
+ 
+            <div class="flex justify-between tablet:flex-col tablet:items-center tablet:gap-y-10">
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-navy text-white text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Parler en public
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Sonia Lefèvre | Coach prise de parole
+                    </p>
+                    <span role="img" aria-label="Note : 5 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Gagnez en aisance et captez votre auditoire
+                    </p>
+                </article>
+ 
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-navy text-white text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Gérer le stress
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Lucie Garnier | Formatrice
+                    </p>
+                    <span role="img" aria-label="Note : 4 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star opacity-30" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Apprenez à rester serein face aux défis
+                    </p>
+                </article>
+ 
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-navy text-white text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Travailler en équipe
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        David Moreau | Expert
+                    </p>
+                    <span role="img" aria-label="Note : 5 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Collaborez efficacement, même à distance
+                    </p>
+                </article>
+ 
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-navy text-white text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Gérer son temps
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Claire Dumas | Coach organisation
+                    </p>
+                    <span role="img" aria-label="Note : 4 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star opacity-30" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Optimisez vos journées et gagnez en efficacité
+                    </p>
+                </article>
+            </div>
+ 
+            <a href="#" class="block w-fit mt-[43px] tablet:mt-9 mx-auto px-[27px] bg-navy text-white btn">
+                Voir plus de formations
+            </a>
+        </section>
+ 
+        <section class="pt-11 px-[6%] pb-[51px] tablet:py-10 tablet:px-6 bg-navy text-white zone-sombre">
+            <h2 class="mb-12 tablet:mb-7 text-[35px] font-bold leading-[43px] tablet:text-center">
+                Les formations récentes
+            </h2>
+ 
+            <div class="flex justify-between tablet:flex-col tablet:items-center tablet:gap-y-10">
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-white text-navy text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Mieux communiquer
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Julien Martel | Coach en comm.
+                    </p>
+                    <span role="img" aria-label="Note : 5 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Améliorez vos échanges et votre impact relationnel
+                    </p>
+                </article>
+ 
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-white text-navy text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Maîtriser ses émotions
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Amel Benali | Psy. du travail
+                    </p>
+                    <span role="img" aria-label="Note : 5 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Développez calme et intelligence émotionnelle
+                    </p>
+                </article>
+ 
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-white text-navy text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Résoudre les problèmes
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Thomas Rivière | Expert
+                    </p>
+                    <span role="img" aria-label="Note : 4 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star opacity-30" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Analysez, décidez et trouvez des solutions durables
+                    </p>
+                </article>
+ 
+                <article class="flex flex-col w-1/5 tablet:w-[305px] tablet:max-w-full">
+                    <img src="./images/img-course.png" alt="" class="w-full aspect-[305/206] object-cover">
+                    <p class="relative self-end -mt-4 mr-[11px] py-1.5 px-2.5 rounded-full bg-white text-navy text-[20px] laptop:text-[17px] font-bold leading-5 shadow-[0_4px_10px_rgba(0,0,0,0.25)]">
+                        15,99 € <s class="ml-1 text-[10px] font-medium">60 €</s>
+                    </p>
+                    <h3 class="mt-2.5 ml-3.5 text-2xl desktop:whitespace-normal laptop:text-[19px] font-bold leading-7 whitespace-nowrap">
+                        Leadership positif
+                    </h3>
+                    <p class="mt-2 ml-3.5 leading-5 desktop:whitespace-normal laptop:text-[14px] whitespace-nowrap">
+                        Marc Nguyen | Consultant
+                    </p>
+                    <span role="img" aria-label="Note : 4 sur 5" class="flex gap-[3px] mt-2 ml-3.5 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star opacity-30" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2.5 ml-3.5 leading-[18px] laptop:text-[14px]">
+                        Inspirez, motivez et fédérez votre équipe
+                    </p>
+                </article>
+            </div>
+ 
+            <a href="#" class="block w-fit mt-[43px] tablet:mt-9 mx-auto px-[27px] bg-white text-navy btn">
+                Voir plus de formations
+            </a>
+        </section>
+        <section class="pt-[51px] px-[9%] pb-[131px] tablet:py-12 tablet:px-6">
+            <h2 id="title-reviews" class="mb-[60px] tablet:mb-8 text-center text-[40px] font-extrabold leading-[49px] uppercase">
+                Avis clients
+            </h2>
+ 
+            <div class="flex tablet:flex-col tablet:gap-y-10">
+                <article class="w-1/2 tablet:flex tablet:flex-col tablet:items-center tablet:w-full tablet:text-center">
+                    <img src="./images/juliette.png" alt="Photo de profil de Juliette" class="w-[139px] h-[139px] tablet:w-[150px] tablet:h-[150px] rounded-full object-cover">
+                    <h3 class="mt-[5px] text-[24px] font-bold leading-7">Juliette</h3>
+                    <span role="img" aria-label="Note : 5 sur 5" class="flex gap-[3px] mt-2 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2 leading-[30px]">
+                        J’ai trouvé le parcours très bien structuré : vidéos courtes, quizzes pertinents et projets pratiques qui m’ont permis d’appliquer immédiatement les notions. L’interface est claire et la progression est motivante, parfait pour se former en autonomie.
+                    </p>
+                </article>
+ 
+                <article class="w-1/2 pl-8 tablet:flex tablet:flex-col tablet:items-center tablet:w-full tablet:pl-0 tablet:text-center">
+                    <img src="./images/camille.png" alt="Photo de profil de Camille" class="w-[139px] h-[139px] tablet:w-[150px] tablet:h-[150px] rounded-full object-cover">
+                    <h3 class="mt-[5px] text-[24px] font-bold leading-7">Camille</h3>
+                    <span role="img" aria-label="Note : 5 sur 5" class="flex gap-[3px] mt-2 text-[#FFC700] text-[20px]">
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        <i class="fa-solid fa-star" aria-hidden="true"></i>
+                    </span>
+                    <p class="mt-2 leading-[30px]">
+                        Bon équilibre entre théorie et pratique. Les chapitres sont détaillés, et le support et les corrections automatiques ont vraiment aidé. Idéal pour démarrer et progresser rapidement.
+                    </p>
+                </article>
+            </div>
+        </section>
+ 
+        <section id="avantages" class="flex items-start gap-[26px] pt-[76px] px-[6%] pb-[93px] tablet:flex-col tablet:items-stretch tablet:gap-8 tablet:py-12 tablet:px-6 bg-neutral">
+            <div class="w-1/2 tablet:w-full">
+                <h2 class="mb-12 tablet:mb-6 text-[40px] font-extrabold leading-[49px] uppercase tablet:text-center">
+                    Les avantages Klivio
+                </h2>
+ 
+                <ul class="text-[24px] leading-7 tablet:text-[17px] tablet:leading-6 space-y-[18px] tablet:space-y-[14px]">
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-solid fa-arrow-right -rotate-45 text-green list-icon" aria-hidden="true"></i>
+                        <span>Suivi de sa progression</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                    <i class="fa-regular fa-pen-to-square text-green list-icon" aria-hidden="true"></i>
+                        <span>Exercices et QCM pour la mise en pratique</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-solid fa-download text-green list-icon" aria-hidden="true"></i>
+                        <span>Possibilité de télécharger/imprimer les formations</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-regular fa-star text-green list-icon" aria-hidden="true"></i>
+ 
+                        <span>Contenu qualitatif et vérifié</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-solid fa-clock-rotate-left text-green list-icon" aria-hidden="true"></i>
+                        <span>Suivi en autonomie, 24h/24, 7j/7</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-regular fa-comment-dots text-green list-icon" aria-hidden="true"></i>
+                        <span>Espaces d’échanges dédiés pour poser ses questions sur les formations</span>
+                    </li>
+                </ul>
+            </div>
+ 
+            <img src="./images/avantages.png" alt="Personne souriante devant son ordinateur" class="w-1/2 tablet:w-full aspect-[727/472] object-cover">
+        </section>
+ 
+ 
+          <section class="flex items-start gap-20 pt-[70px] px-[6%] pb-[78px] tablet:flex-col tablet:items-stretch tablet:gap-6 tablet:py-12 tablet:px-6 bg-green">
+            <img src="./images/become-author.png" alt="Personne en train de préparer une formation sur son bureau" class=" w-1/2 tablet:w-full aspect-[729/487] tablet:order-2">
+ 
+            <div class="w-1/2 tablet:contents">
+                <h2 class="mb-[33px] max-w-[560px] tablet:max-w-none tablet:mb-0 text-[40px] font-extrabold leading-[54px] tablet:leading-[49px] uppercase tablet:text-center tablet:order-1">
+                    Créez vos formations <span class="tablet:hidden">avec Klivio</span>
+                </h2>
+ 
+                <ul class="tablet:order-3 text-[24px] leading-7 tablet:text-[17px] tablet:leading-6 space-y-[18px] tablet:space-y-[14px]">
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-solid fa-hand-holding-dollar text-white list-icon" aria-hidden="true"></i>
+                        <span>Commission unique, au pourcentage sur les ventes</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-regular fa-heart text-white list-icon" aria-hidden="true"></i>
+                        <span>Mise en avant sur la plateforme</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-solid fa-pencil text-white list-icon" aria-hidden="true"></i>
+                        <span>Contrôle total sur le cours : contenu, prix</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-solid fa-gear text-white list-icon" aria-hidden="true"></i>
+                        <span>Fonctionnalités avancées : espace commentaires, possibilité de créer des QCM, exercices, vidéos, téléchargement en PDF, suivi des statistiques des ventes, gestion de codes promos, gestion de la facturation, etc.</span>
+                    </li>
+ 
+                    <li class="flex items-start gap-[34px] tablet:gap-4">
+                        <i class="fa-regular fa-id-badge text-white list-icon" aria-hidden="true"></i>
+                        <span>Le professeur reste 100 % propriétaire de sa formation et conserve tous ses droits d’auteur</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+ 
+        <section class="flex tablet:flex-col bg-navy">
+            <div class="w-1/2 tablet:w-full pt-[175px] pr-[4%] pb-[182px] pl-[6%] desktop:py-[90px] tablet:py-12 tablet:px-6 bg-neutral">
+                <h2 class="mb-[35px] tablet:mb-5 text-[40px] font-extrabold leading-[49px] uppercase tablet:text-center">
+                    À propos de Klivio
+                </h2>
+                <p class="text-[18px] tablet:text-[15px] leading-7 tablet:leading-6">
+                    Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.
+                </p>
+                <p class="mt-[18px] text-[18px] tablet:text-[15px] leading-7 tablet:leading-6">
+                    Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.
+                </p>
+            </div>
+ 
+            <img src="./images/logo.png" alt="Logo Klivio" class="w-1/4 tablet:w-[220px] m-auto tablet:my-[146px] tablet:mx-auto object-contain">
+        </section>
+ 
+        <section id="contact" class="pt-[52px] px-[10%] pb-[78px] tablet:py-12 tablet:px-6">
+            <h2 class="text-center text-[40px] font-extrabold leading-[49px] uppercase after:content-[''] after:block after:w-[350px] tablet:after:w-[200px] after:h-px after:mt-[33px] tablet:after:mt-5 after:mx-auto after:bg-[#ACB1B8]">
+                Nous contacter
+            </h2>
+ 
+            <form action="#" method="post" class="flex flex-wrap justify-between gap-y-14 tablet:gap-y-4 mt-14 tablet:mt-8">
+                <div class="w-[45%] tablet:w-full">
+                    <label for="name" class="sr-only">Nom</label>
+                    <input type="text" id="name" name="name" placeholder="Nom" autocomplete="name" required class="block w-full h-[45px] px-[18px] bg-navy text-white text-[15px]">
+                </div>
+ 
+                <div class="w-[45%] tablet:w-full">
+                    <label for="email" class="sr-only">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" autocomplete="email" required class="block w-full h-[45px] px-[18px] bg-navy text-white text-[15px]">
+                </div>
+ 
+                <div class="w-full">
+                    <label for="message" class="sr-only">Votre message</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Votre message" required class="block w-full h-[194px] tablet:h-40 pt-[17px] px-[18px] bg-navy text-white text-[15px] resize-y"></textarea>
+                </div>
+ 
+                <button type="submit" class="w-[351px] tablet:w-full h-[45px] mx-auto rounded-md bg-green text-navy btn">
+                    Envoyer
+                </button>
+            </form>
+        </section>
+ 
+    </main>
+ 
+   <!-- Footer -->
+    <footer class="flex flex-wrap zone-sombre items-start pt-[91px] px-[6%] pb-32 tablet:flex-col tablet:items-center tablet:gap-6 tablet:pt-9 tablet:px-5 tablet:pb-11 border-t-[18px] tablet:border-t-[16px] [border-image:linear-gradient(90deg,#44DD8A,#18A0FB)_1] bg-navy text-white text-[15px] leading-6">
+        <a href="index.html" class="w-1/6 mr-[20%] desktop:mr-[8%] tablet:w-[220px] tablet:mr-0">
+            <img src="./images/logo.png" alt="Klivio, retour à l'accueil">
+        </a>
+ 
+        <section class="flex mr-[66px] desktop:mr-5 tablet:flex-col tablet:items-center tablet:gap-7 tablet:w-full tablet:mr-0">
+            <nav class="mt-2.5 mr-[66px] tablet:mt-0 tablet:mr-0 tablet:text-center" aria-labelledby="footer-legal">
+                <h3 id="footer-legal" class="mb-4 tablet:mb-3 text-[15px] font-bold tablet:text-center">Mentions légales</h3>
+                <ul class="space-y-3">
+                    <li><a href="#CGU" class="hover:text-green">CGU</a></li>
+                    <li><a href="#CGV" class="hover:text-green">CGV</a></li>
+                    <li><a href="#FAQ" class="hover:text-green">FAQ</a></li>
+                    <li><a href="#contact" class="hover:text-green">Contact</a></li>
+                </ul>
+            </nav>
+ 
+            <div class="mt-2.5 tablet:mt-0 tablet:text-center">
+ 
+                <h3 class="mb-4 tablet:mb-3 text-[15px] font-bold tablet:text-center">Coordonnées</h3>
+ 
+                <address class="not-italic">
+                <ul class="space-y-3 max-w-[194px]">
+                    <li class="flex items-start gap-6">
+                        <i class="fa-solid fa-location-dot text-[20px] w-5 text-center shrink-0 leading-[inherit]" aria-hidden="true"></i>
+                        <a href="https://maps.app.goo.gl/zFskg7mDN4jo4pAp6" target="_blank" rel="noopener" aria-label="1 place République, 75003 Paris (ouvre la carte dans un nouvel onglet)" class="text-left hover:text-green">
+                            1 place République, 75003 Paris
+                        </a>
+                    </li>
+                    <!-- tel -->
+                    <li class="flex items-start gap-6">
+                        <i class="fa-solid fa-phone text-[20px] w-5 text-center shrink-0 leading-[inherit]" aria-hidden="true"></i>
+                        <a href="tel:+33102030405" class="hover:text-green">01.02.03.04.05</a>
+                    </li>
+                    <!-- mail -->
+                    <li class="flex items-start gap-6">
+                        <i class="fa-regular fa-envelope text-[20px] w-5 text-center shrink-0 leading-[inherit]" aria-hidden="true"></i>
+                        <a href="mailto:contact@klivio.fr" aria-label="nous contacter par mail" class="hover:text-green">contact@klivio.fr</a>
+                    </li>
+                </ul>
+                </address>
+ 
+            </div>
+        </section>
+ 
+        <div class="flex flex-col gap-3 mt-[11px] ml-auto tablet:hidden">
+            <a href="#" class="bg-white text-navy btn">
+                Connexion
+            </a>
+            <a href="#" class="bg-gradient-to-r from-green to-[#17B8DF] text-navy btn">
+                Inscription
+            </a>
+        </div>
+ 
+        <hr class="w-full h-0.5 mt-[37px] bg-green tablet:hidden">
+ 
+        <p class="mt-[26px] tablet:hidden">© Klivio - 2025</p>
+ 
+        <div class="flex items-center gap-[21px] mt-[38px] ml-auto tablet:hidden">
+            <p class="mr-[3px]">Suivez-nous</p>
+            <a href="https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2F%3Flocale%3Dfr_FR" aria-label="Facebook (nouvel onglet)" target="_blank" rel="noopener noreferrer" class="flex hover:opacity-75">
+                    <i class="fa-brands fa-facebook text-gray-200 text-[30px]" aria-hidden="true"></i>
+            </a>
+ 
+            <a href="https://x.com/" aria-label="X (nouvel onglet)" target="_blank" rel="noopener noreferrer" class="flex hover:opacity-75">
+                    <i class="fa-brands fa-x-twitter text-gray-200 text-[30px]" aria-hidden="true"></i>
+            </a>
+ 
+            <a href="https://www.instagram.com/" aria-label="Instagram (nouvel onglet)" target="_blank" rel="noopener noreferrer" class="flex hover:opacity-75">
+                    <i class="fa-brands fa-instagram text-gray-200 text-[30px]" aria-hidden="true"></i>
+            </a>
+ 
+            <a href="https://fr.linkedin.com/" aria-label="LinkedIn (nouvel onglet)" target="_blank" rel="noopener noreferrer" class="flex hover:opacity-75">
+                    <i class="fa-brands fa-linkedin text-gray-200 text-[30px]" aria-hidden="true"></i>
+            </a>
+        </div>
+    </footer>
+</body>
+</html>

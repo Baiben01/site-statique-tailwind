@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Contour visible au clavier, partout (navy par défaut) */
+@layer base {
+  :focus-visible {
+    outline: 3px solid theme("colors.navy");
+    outline-offset: 3px;
+  }
+}
+
+/* Classes réutilisées : boutons, icônes des listes, zones sombres (contour clair au clavier) */
+@layer components {
+  .btn {
+    @apply inline-block w-[130px] py-[11px] rounded text-center text-[15px] font-medium leading-[18px] hover:opacity-85;
+  }
+
+  .list-icon {
+    @apply w-[30px] shrink-0 text-center text-[24px] leading-[inherit] tablet:w-[26px] tablet:text-[20px];
+  }
+
+  .zone-sombre :focus-visible {
+    @apply outline-neutral;
+  }
+}
