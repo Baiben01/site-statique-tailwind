@@ -10,7 +10,7 @@ Intégration de la maquette Klivio avec **Tailwind CSS v3**, avec la même struc
 
 - HTML5 sémantique
 - Tailwind CSS v3
-- Police Montserrat (Google Fonts)
+- Police Nunito Sans (Google Fonts)
 - Icônes Font Awesome, version gratuite (CDN)
 
 ## Pourquoi Tailwind v3 et pas v4 ?
@@ -34,8 +34,8 @@ tailwind/
 
 ## Configuration (`tailwind.config.js`)
 
-- **Couleurs** : `navy` (#152237), `green` (#44DD8A), `neutral` (#F5F5F5).
-- **Police** : Montserrat, puis Arial en secours.
+- **Couleurs** : `navy` (#10302A), `green` (#44DD8A), `neutral` (#F1F7F3), `soft` (#D3E6DA).
+- **Police** : Nunito Sans, puis Arial en secours.
 - **Breakpoints** personnalisés, du plus grand au plus petit (`max-width`) :
 
 | Nom | Largeur max |
